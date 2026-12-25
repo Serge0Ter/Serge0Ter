@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <img src="https://vercel.app|%20Kotlin%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
 </div>
 
@@ -12,7 +12,7 @@
   <a href="mailto:ТВОЯ_ПОЧТА@gmail.com">
     <img src="https://shields.io" alt="Email"/>
   </a>
-</p>
+</p> -->
 
 ### 👨‍💻 Обо мне
 
@@ -27,14 +27,14 @@
 
 ### 🛠 Мой стек технологий
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://shields.io" alt="Kotlin" />
   <img src="https://shields.io" alt="Android" />
   <img src="https://shields.io" alt="Java" />
   <img src="https://shields.io" alt="Android Studio" />
   <img src="https://shields.io" alt="Git" />
   <img src="https://shields.io" alt="SQLite / Room" />
-</p>
+</p> -->
 
 - **Языки:** Kotlin, Java (базовый)
 - **Архитектура и паттерны:** Clean Architecture, MVVM, OOP, SOLID
@@ -44,7 +44,7 @@
 
 ---
 
-### 🚀 Избранные проекты
+<!-- ### 🚀 Избранные проекты
 
 | Проект | Описание | Стек |
 | :--- | :--- | :--- |
@@ -63,4 +63,4 @@
 
 <div align="center">
   <img src="https://herokuapp.com" alt="GitHub Streak" />
-</div>
+</div> -->
